@@ -1,0 +1,16 @@
+.shell {
+  margin-left: var(--rail-width);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+}
+
+@media (max-width: 720px) {
+  .shell {
+    margin-left: 0;
+  }
+}
