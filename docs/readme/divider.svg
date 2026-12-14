@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" role="img" aria-label="Browse, add, checkout">
+<defs><linearGradient id="cy" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#33e0ff"/><stop offset="1" stop-color="#7c6cff"/></linearGradient>
+<style>text{font-family:Verdana,sans-serif}@keyframes flow{to{stroke-dashoffset:-36}}@keyframes travel{0%{transform:translateX(0)}100%{transform:translateX(1080px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style></defs>
+<rect width="1200" height="60" rx="16" fill="#0b1026"/>
+<path d="M40 30h1120" stroke="url(#cy)" stroke-width="3" stroke-dasharray="9 9" style="animation:flow 1s linear infinite"/>
+<g style="animation:travel 6s ease-in-out infinite alternate"><circle cx="60" cy="30" r="13" fill="#33e0ff"/><text x="51" y="37" font-size="15">🛒</text></g>
+<text x="600" y="24" text-anchor="middle" font-size="13" letter-spacing="4" fill="#aab1c4">BROWSE · ADD · CHECKOUT</text></svg>
